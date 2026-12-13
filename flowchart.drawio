@@ -1,0 +1,267 @@
+<mxfile host="65bd71144e">
+    <diagram name="Page-1" id="urCpTY23qXGQHStA7311">
+        <mxGraphModel dx="6404" dy="3308" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=26;fontStyle=1;fontColor=#0F4C45;" value="DSS Application Process Flowchart" vertex="1">
+                    <mxGeometry height="38" width="1100" x="-137" y="-311" as="geometry"/>
+                </mxCell>
+                <mxCell id="subtitle" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=13;fontStyle=2;fontColor=#546E7A;" value="Accurate workflow between Streamlit UI, auth.py, presets.py, and dss_core.py (Matrix, Tree, Tab C &amp; Tab D)" vertex="1">
+                    <mxGeometry height="24" width="1100" x="-137" y="-271" as="geometry"/>
+                </mxCell>
+                <mxCell id="start" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=13;rounded=1;arcSize=50;fillColor=#1B7F6B;strokeColor=#0F4C45;fontColor=#FFFFFF;fontStyle=1;strokeWidth=1.5;" value="Start: Open the app in Streamlit" vertex="1">
+                    <mxGeometry height="44" width="360" x="233" y="-231" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=13;rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#0F4C45;fontColor=#1A1A1A;strokeWidth=1.5;" value="Sign in, create an account, or continue as guest (auth.py)" vertex="1">
+                    <mxGeometry height="48" width="460" x="183" y="-163" as="geometry"/>
+                </mxCell>
+                <mxCell id="tA" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=13;rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#0F4C45;fontColor=#1A1A1A;strokeWidth=1.5;" value="Tab A: Describe company, problem &amp; goal (or load case study from presets.py)" vertex="1">
+                    <mxGeometry height="50" width="460" x="183" y="-91" as="geometry"/>
+                </mxCell>
+                <mxCell id="tB" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=13;rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#0F4C45;fontColor=#1A1A1A;strokeWidth=1.5;" value="Tab B &amp; Sidebar: Load preset/example or edit tables; set currency, max_score &amp; tie-break rules" vertex="1">
+                    <mxGeometry height="54" width="520" x="153" y="-17" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_start_s2" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="s2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_s2_tA" edge="1" parent="1" source="s2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="tA" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_tA_tB" edge="1" parent="1" source="tA" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="tB" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hL" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=13;rounded=1;arcSize=30;fillColor=#1B7F6B;strokeColor=#1B7F6B;fontColor=#FFFFFF;fontStyle=1;strokeWidth=1.5;" value="Decision Matrix Path (Certainty - Weighted Scoring)" vertex="1">
+                    <mxGeometry height="36" width="380" x="-137" y="67" as="geometry"/>
+                </mxCell>
+                <mxCell id="hR" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=13;rounded=1;arcSize=30;fillColor=#1F3A5F;strokeColor=#1F3A5F;fontColor=#FFFFFF;fontStyle=1;strokeWidth=1.5;" value="Decision Tree Path (Risk - EMV &amp; Roll-Back)" vertex="1">
+                    <mxGeometry height="36" width="380" x="583" y="67" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_tB_hL" edge="1" parent="1" source="tB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="hL" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="413" y="51"/>
+                            <mxPoint x="53" y="51"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_tB_hR" edge="1" parent="1" source="tB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="hR" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="413" y="51"/>
+                            <mxPoint x="773" y="51"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="L_a" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=13;rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#0F4C45;fontColor=#1A1A1A;strokeWidth=1.5;" value="Enter/edit criteria weights &amp; alternative scores" vertex="1">
+                    <mxGeometry height="52" width="320" x="-107" y="127" as="geometry"/>
+                </mxCell>
+                <mxCell id="L_b" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=11.5;rhombus;fillColor=#E8F3F1;strokeColor=#0F4C45;fontColor=#1A1A1A;strokeWidth=1.5;" value="validate_matrix(): ≥2 alts, ≥1 criterion, no NaNs, weights ≥0 &amp; sum&gt;0, scores in [0, max_score], unique alts?" vertex="1">
+                    <mxGeometry height="165" width="390" x="-142" y="203" as="geometry"/>
+                </mxCell>
+                <mxCell id="L_err" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;rounded=1;arcSize=12;fillColor=#FDECEA;strokeColor=#C62828;fontColor=#7F1D1D;strokeWidth=2;" value="Return Matrix validation errors; stop Matrix calculation only" vertex="1">
+                    <mxGeometry height="90" width="130" x="268" y="241" as="geometry"/>
+                </mxCell>
+                <mxCell id="L_c" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#0F4C45;fontColor=#1A1A1A;strokeWidth=1.5;" value="decision_matrix(): weighted = score × weight, total = sum(weighted), max_possible = sum(weights) × max(scores)" vertex="1">
+                    <mxGeometry height="64" width="340" x="-117" y="393" as="geometry"/>
+                </mxCell>
+                <mxCell id="L_d" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;rhombus;fillColor=#E8F3F1;strokeColor=#0F4C45;fontColor=#1A1A1A;strokeWidth=1.5;" value="Top total score tied within TIE_TOL (1e-9)?" vertex="1">
+                    <mxGeometry height="120" width="330" x="-112" y="483" as="geometry"/>
+                </mxCell>
+                <mxCell id="L_tie" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;rounded=1;arcSize=12;fillColor=#FFF3E0;strokeColor=#EF6C00;fontColor=#7A3E00;strokeWidth=2;" value="Tie-break: NONE (report unresolved) / &lt;criterion&gt; first + weight order / AUTO (heaviest criterion first)" vertex="1">
+                    <mxGeometry height="62" width="340" x="-117" y="629" as="geometry"/>
+                </mxCell>
+                <mxCell id="L_e" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12.5;rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#0F4C45;fontColor=#1A1A1A;strokeWidth=1.5;" value="Sort ranking, pick winner, build step strings &amp; explain_matrix() summary" vertex="1">
+                    <mxGeometry height="58" width="340" x="-117" y="717" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_hL_La" edge="1" parent="1" source="hL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="L_a" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_La_b" edge="1" parent="1" source="L_a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="L_b" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_Lb_yes" edge="1" parent="1" source="L_b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#2E8B57;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#2E8B57;labelBackgroundColor=#FFFFFF;" target="L_c" value="Yes">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="18" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_Lb_no" edge="1" parent="1" source="L_b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#C62828;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#C62828;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="L_err" value="No">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_Lerr_tc" edge="1" parent="1" source="L_err" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#C62828;exitX=0.5;exitY=1;entryX=0.43;entryY=0;" target="tC" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_Lc_d" edge="1" parent="1" source="L_c" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="L_d" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_Ld_yes" edge="1" parent="1" source="L_d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#2E8B57;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#2E8B57;labelBackgroundColor=#FFFFFF;" target="L_tie" value="Yes">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="18" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_Ld_no" edge="1" parent="1" source="L_d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#D9480F;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#D9480F;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="L_e" value="No">
+                    <mxGeometry relative="1" x="-0.9" as="geometry">
+                        <mxPoint y="-12" as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="241" y="543"/>
+                            <mxPoint x="241" y="746"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_Ltie_e" edge="1" parent="1" source="L_tie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="L_e" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_Le_tc" edge="1" parent="1" source="L_e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;exitX=0.5;exitY=1;entryX=0.15;entryY=0;" target="tC" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="R_a" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=13;rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#1F3A5F;fontColor=#1A1A1A;strokeWidth=1.5;" value="Enter/edit options, costs, outcomes, probabilities &amp; payoffs" vertex="1">
+                    <mxGeometry height="52" width="320" x="613" y="127" as="geometry"/>
+                </mxCell>
+                <mxCell id="R_b" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=11.5;rhombus;fillColor=#E6ECF5;strokeColor=#1F3A5F;fontColor=#1A1A1A;strokeWidth=1.5;" value="validate_tree(): ≥1 option, unique names, no NaNs, prob in [0,1], sum(prob)=1 (±PROB_TOL 1e-6), known options?" vertex="1">
+                    <mxGeometry height="165" width="390" x="578" y="203" as="geometry"/>
+                </mxCell>
+                <mxCell id="R_err" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;rounded=1;arcSize=12;fillColor=#FDECEA;strokeColor=#C62828;fontColor=#7F1D1D;strokeWidth=2;" value="Return Tree validation errors; stop Tree calculation only" vertex="1">
+                    <mxGeometry height="90" width="130" x="428" y="241" as="geometry"/>
+                </mxCell>
+                <mxCell id="R_c" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#1F3A5F;fontColor=#1A1A1A;strokeWidth=1.5;" value="decision_tree(): EV = sum(p×payoff), Net gain = EV − Cost, plus Risk (std), Worst/Best net &amp; do_nothing_beats_all" vertex="1">
+                    <mxGeometry height="64" width="340" x="603" y="393" as="geometry"/>
+                </mxCell>
+                <mxCell id="R_d" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;rhombus;fillColor=#E6ECF5;strokeColor=#1F3A5F;fontColor=#1A1A1A;strokeWidth=1.5;" value="Top Net gain tied within TIE_TOL (1e-9)?" vertex="1">
+                    <mxGeometry height="120" width="330" x="608" y="483" as="geometry"/>
+                </mxCell>
+                <mxCell id="R_tie" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;rounded=1;arcSize=12;fillColor=#FFF3E0;strokeColor=#EF6C00;fontColor=#7A3E00;strokeWidth=2;" value="Tie-break: NONE / selected rule + AUTO fallback / AUTO (Lowest risk → Highest worst-case → Lowest cost)" vertex="1">
+                    <mxGeometry height="62" width="340" x="603" y="629" as="geometry"/>
+                </mxCell>
+                <mxCell id="R_e" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12.5;rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#1F3A5F;fontColor=#1A1A1A;strokeWidth=1.5;" value="Sort ranking, pick winner, build step strings &amp; explain_tree() summary" vertex="1">
+                    <mxGeometry height="58" width="340" x="603" y="717" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_hR_Ra" edge="1" parent="1" source="hR" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="R_a" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_Ra_b" edge="1" parent="1" source="R_a" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="R_b" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_Rb_yes" edge="1" parent="1" source="R_b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#2E8B57;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#2E8B57;labelBackgroundColor=#FFFFFF;" target="R_c" value="Yes">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="18" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_Rb_no" edge="1" parent="1" source="R_b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#C62828;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#C62828;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="R_err" value="No">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_Rerr_tc" edge="1" parent="1" source="R_err" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#C62828;exitX=0.5;exitY=1;entryX=0.57;entryY=0;" target="tC" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_Rc_d" edge="1" parent="1" source="R_c" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="R_d" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_Rd_yes" edge="1" parent="1" source="R_d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#2E8B57;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#2E8B57;labelBackgroundColor=#FFFFFF;" target="R_tie" value="Yes">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="18" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_Rd_no" edge="1" parent="1" source="R_d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#D9480F;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#D9480F;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="R_e" value="No">
+                    <mxGeometry relative="1" x="-0.9" as="geometry">
+                        <mxPoint y="-12" as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="585" y="543"/>
+                            <mxPoint x="585" y="746"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_Rtie_e" edge="1" parent="1" source="R_tie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="R_e" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_Re_tc" edge="1" parent="1" source="R_e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;exitX=0.5;exitY=1;entryX=0.85;entryY=0;" target="tC" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="tC" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12.5;rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#0F4C45;fontColor=#1A1A1A;strokeWidth=1.5;" value="Tab C: Display KPIs, weighted/tree tables, step-by-step calculations, Plotly charts, tie logs &amp; explanations (or validation errors)" vertex="1">
+                    <mxGeometry height="58" width="960" x="-67" y="811" as="geometry"/>
+                </mxCell>
+                <mxCell id="tD" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12.5;rhombus;fillColor=#E8F3F1;strokeColor=#0F4C45;fontColor=#1A1A1A;strokeWidth=1.5;" value="Tab D: Do Matrix and Tree select the same winner?" vertex="1">
+                    <mxGeometry height="120" width="480" x="173" y="899" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_tC_tD" edge="1" parent="1" source="tC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="tD" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="yesbox" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12.5;rounded=1;arcSize=18;fillColor=#EBF7EE;strokeColor=#2E8B57;fontColor=#14532D;strokeWidth=1.5;" value="Agreement: Highlight robust joint winner &amp; compare Matrix total vs. Tree Net gain/EV/Risk" vertex="1">
+                    <mxGeometry height="64" width="380" x="-117" y="1049" as="geometry"/>
+                </mxCell>
+                <mxCell id="tD_common" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;rhombus;fillColor=#FFF8EB;strokeColor=#EF6C00;fontColor=#7A3E00;strokeWidth=1.5;" value="Disagreement: Are there common alternatives between Matrix &amp; Tree?" vertex="1">
+                    <mxGeometry height="110" width="420" x="533" y="1033" as="geometry"/>
+                </mxCell>
+                <mxCell id="tD_common_yes" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;rounded=1;arcSize=14;fillColor=#FFF3E0;strokeColor=#EF6C00;fontColor=#7A3E00;strokeWidth=1.5;" value="Compute combined rank on common options; tie-break by highest Tree Net gain &amp; explain trade-off" vertex="1">
+                    <mxGeometry height="66" width="310" x="353" y="1177" as="geometry"/>
+                </mxCell>
+                <mxCell id="tD_common_no" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;rounded=1;arcSize=14;fillColor=#FDECEA;strokeColor=#C62828;fontColor=#7F1D1D;strokeWidth=1.5;" value="Show warning: No common alternatives between Matrix &amp; Tree; explain both winners separately" vertex="1">
+                    <mxGeometry height="66" width="300" x="693" y="1177" as="geometry"/>
+                </mxCell>
+                <mxCell id="tD_out" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=13;rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#0F4C45;fontColor=#1A1A1A;strokeWidth=1.5;" value="Tab D Output: Side-by-side rankings, explanations &amp; Excel workbook export (dss_results.xlsx)" vertex="1">
+                    <mxGeometry height="54" width="560" x="133" y="1281" as="geometry"/>
+                </mxCell>
+                <mxCell id="end" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=13;rounded=1;arcSize=50;fillColor=#1B7F6B;strokeColor=#0F4C45;fontColor=#FFFFFF;fontStyle=1;strokeWidth=1.5;" value="End: Final Decision &amp; Exported Report" vertex="1">
+                    <mxGeometry height="46" width="340" x="243" y="1365" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_tD_yes" edge="1" parent="1" source="tD" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#2E8B57;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#2E8B57;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" target="yesbox" value="Yes">
+                    <mxGeometry relative="1" x="-0.6" as="geometry">
+                        <mxPoint y="-12" as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="73" y="959"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_tD_no" edge="1" parent="1" source="tD" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#D9480F;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#D9480F;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="tD_common" value="No">
+                    <mxGeometry relative="1" x="-0.6" as="geometry">
+                        <mxPoint y="-12" as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="743" y="959"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_common_yes" edge="1" parent="1" source="tD_common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#2E8B57;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#2E8B57;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" target="tD_common_yes" value="Yes">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="508" y="1088"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_common_no" edge="1" parent="1" source="tD_common" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#C62828;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#C62828;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="tD_common_no" value="No">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="843" y="1088"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_yes_out" edge="1" parent="1" source="yesbox" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;exitX=0.5;exitY=1;entryX=0.15;entryY=0;" target="tD_out" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="73" y="1263"/>
+                            <mxPoint x="217" y="1263"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_cyes_out" edge="1" parent="1" source="tD_common_yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="tD_out" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="508" y="1263"/>
+                            <mxPoint x="413" y="1263"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_cno_out" edge="1" parent="1" source="tD_common_no" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;exitX=0.5;exitY=1;entryX=0.85;entryY=0;" target="tD_out" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="843" y="1263"/>
+                            <mxPoint x="609" y="1263"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_out_end" edge="1" parent="1" source="tD_out" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#37474F;" target="end" value=""/>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
