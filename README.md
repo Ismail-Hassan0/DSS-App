@@ -95,9 +95,8 @@ Real-world business expansion involves both **qualitative/multi-criteria trade-o
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Ismail-Hassan0/Decision_Support_System-App
-.git
-cd Your-Repo-Name
+git clone https://github.com/Ismail-Hassan0/Decision_Support_System-App.git
+cd Decision_Support_System-App
 ```
 
 ### 2. Install Dependencies
@@ -121,4 +120,4 @@ python test_auth.py
 
 ## 👥 Team
 
-DDeveloped by **Nexora Team**: Shahd Mohamed Mohamed Awad,Omar Talal Qubaisi Darwish,Ismail Samir Elsayed Hassan — Decision Support Systems Project (2026–2027).
+Developed by **Nexora Team**: Shahd Mohamed Mohamed Awad,Omar Talal Qubaisi Darwish,Ismail Samir Elsayed Hassan — Decision Support Systems Project (2026–2027).
